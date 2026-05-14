@@ -1,0 +1,9 @@
+description = "Route a Markdown task file to AI coding-agent roles."
+prompt = """
+Use the MCP tool `agentpack_route`.
+
+Arguments from the user: {{args}}
+
+Treat the first argument as the Markdown task file path. Do not pass `out` unless the user explicitly asks to write a report. Do not pass `force` unless the user explicitly asks to overwrite an existing report.
+"""
+

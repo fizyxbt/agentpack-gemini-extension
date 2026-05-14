@@ -1,0 +1,15 @@
+{
+  "name": "agentpack-gemini-extension",
+  "version": "0.1.0",
+  "description": "Local preflight, context budget and task routing tools for Gemini CLI agent workflows.",
+  "mcpServers": {
+    "agentpack": {
+      "command": "python3",
+      "args": ["${extensionPath}/server/agentpack_mcp.py"],
+      "cwd": "${extensionPath}"
+    }
+  },
+  "contextFileName": "GEMINI.md",
+  "excludeTools": ["run_shell_command(rm -rf)", "run_shell_command(curl)", "run_shell_command(wget)"]
+}
+
